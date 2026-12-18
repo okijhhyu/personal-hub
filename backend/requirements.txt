@@ -1,0 +1,11 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+sqlalchemy>=2.0
+pydantic[email]>=2.6
+PyJWT>=2.8
+httpx[socks]>=0.27
+feedparser>=6.0
+beautifulsoup4>=4.12
+holidays>=0.50
+python-dateutil>=2.9
+pytest>=8.0

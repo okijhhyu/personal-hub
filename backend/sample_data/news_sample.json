@@ -1,0 +1,172 @@
+{
+  "bbc-world": [
+    {
+      "title": "Leaders agree on framework for regional ceasefire talks",
+      "summary": "Diplomats from several countries said a draft framework would be reviewed next week.",
+      "hours_ago": 2
+    },
+    {
+      "title": "Floods force thousands to leave homes along river basin",
+      "summary": "Rescue teams are using boats to reach isolated villages.",
+      "hours_ago": 6
+    },
+    {
+      "title": "Election commission confirms record turnout in run-off",
+      "summary": "Officials expect final figures later today.",
+      "hours_ago": 11
+    }
+  ],
+  "bbc-tech": [
+    {
+      "title": "New chip design promises longer battery life for laptops",
+      "summary": "Engineers say the approach cuts idle power use by a third.",
+      "hours_ago": 3
+    },
+    {
+      "title": "Regulators open review of messaging app data practices",
+      "summary": "The review will focus on how long messages are stored.",
+      "hours_ago": 8
+    },
+    {
+      "title": "Open-source toolkit makes on-device translation easier",
+      "summary": "Developers can run small language models without a server.",
+      "hours_ago": 14
+    }
+  ],
+  "bbc-science": [
+    {
+      "title": "Telescope spots unusually young galaxy in early universe",
+      "summary": "Astronomers say the find may rewrite models of star formation.",
+      "hours_ago": 4
+    },
+    {
+      "title": "Coral reef shows signs of recovery after heatwave",
+      "summary": "Researchers credit cooler currents and local protection.",
+      "hours_ago": 9
+    },
+    {
+      "title": "Trial of new malaria vaccine shows strong early results",
+      "summary": "Larger studies are planned for next year.",
+      "hours_ago": 20
+    }
+  ],
+  "bbc-business": [
+    {
+      "title": "Central bank holds rates and signals cautious outlook",
+      "summary": "Markets reacted calmly to the announcement.",
+      "hours_ago": 1
+    },
+    {
+      "title": "Retailers report mixed holiday season so far",
+      "summary": "Online sales grew while store traffic stayed flat.",
+      "hours_ago": 7
+    },
+    {
+      "title": "Shipping costs ease as port delays shrink",
+      "summary": "Analysts expect lower prices on imported goods.",
+      "hours_ago": 16
+    }
+  ],
+  "hn": [
+    {
+      "title": "Show HN: A tiny database written in a weekend",
+      "summary": "The author shares design notes and benchmarks.",
+      "hours_ago": 2
+    },
+    {
+      "title": "Why we moved our build system back to plain Makefiles",
+      "summary": "A postmortem on tooling complexity.",
+      "hours_ago": 5
+    },
+    {
+      "title": "Ask HN: What are you reading this month?",
+      "summary": "Hundreds of book recommendations in the thread.",
+      "hours_ago": 10
+    }
+  ],
+  "lenta": [
+    {
+      "title": "Эксперты обсудили итоги международной встречи по климату",
+      "summary": "Стороны договорились продолжить переговоры в следующем году.",
+      "hours_ago": 2
+    },
+    {
+      "title": "В регионе открыли новый участок скоростной дороги",
+      "summary": "Время в пути сократится почти вдвое.",
+      "hours_ago": 6
+    },
+    {
+      "title": "Синоптики предупредили о сильном снегопаде на выходных",
+      "summary": "В ряде областей ожидается ухудшение видимости на дорогах.",
+      "hours_ago": 12
+    }
+  ],
+  "meduza": [
+    {
+      "title": "Что известно о новом законе о цифровых сервисах",
+      "summary": "Разбираем главные изменения для пользователей.",
+      "hours_ago": 3
+    },
+    {
+      "title": "Опубликованы итоги крупного опроса о доверии к СМИ",
+      "summary": "Исследование охватило несколько тысяч респондентов.",
+      "hours_ago": 9
+    },
+    {
+      "title": "Как устроена работа ночных поездов в Европе",
+      "summary": "Репортаж с маршрута через пять стран.",
+      "hours_ago": 18
+    }
+  ],
+  "habr": [
+    {
+      "title": "Как мы ускорили сборку фронтенда в три раза",
+      "summary": "Разбор конфигурации webpack и кэширования.",
+      "hours_ago": 2
+    },
+    {
+      "title": "Практика Module Federation: подводные камни",
+      "summary": "Версионирование общих зависимостей и типизация.",
+      "hours_ago": 7
+    },
+    {
+      "title": "Vue 3: реактивность под капотом",
+      "summary": "Пошаговый разбор Proxy и эффектов.",
+      "hours_ago": 13
+    }
+  ],
+  "nplus1": [
+    {
+      "title": "Астрономы нашли необычную экзопланету с ультракоротким годом",
+      "summary": "Период обращения составляет менее суток.",
+      "hours_ago": 5
+    },
+    {
+      "title": "Учёные научились считывать структуру белков быстрее",
+      "summary": "Метод использует нейросеть и небольшой набор данных.",
+      "hours_ago": 11
+    },
+    {
+      "title": "В арктических водах обнаружили новый вид планктона",
+      "summary": "Находку сделали во время экспедиции.",
+      "hours_ago": 22
+    }
+  ],
+  "sportsru": [
+    {
+      "title": "Сборная выиграла первый матч турнира",
+      "summary": "Решающий гол забили в конце второго тайма.",
+      "hours_ago": 3
+    },
+    {
+      "title": "Лидер чемпионата сохранил отрыв в таблице",
+      "summary": "Ближайший соперник потерял очки дома.",
+      "hours_ago": 8
+    },
+    {
+      "title": "Теннисист вышел в четвертьфинал после трёх сетов",
+      "summary": "Матч длился почти три часа.",
+      "hours_ago": 15
+    }
+  ]
+}

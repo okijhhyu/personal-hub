@@ -1,0 +1,54 @@
+{
+  "en": {
+    "facts": [
+      "Honey kept in sealed containers can stay edible for thousands of years.",
+      "Octopuses have three hearts.",
+      "A day on Venus is longer than its year.",
+      "Botanically, bananas are berries but strawberries are not.",
+      "Wombats produce cube-shaped droppings.",
+      "Sound travels roughly four times faster in water than in air.",
+      "A group of flamingos is called a flamboyance.",
+      "Sunlight takes about eight minutes to reach Earth.",
+      "Sharks existed before trees did.",
+      "The Eiffel Tower grows a few centimetres taller in summer heat."
+    ],
+    "tips": [
+      "Attach a new habit to one you already do every day.",
+      "Make the first step so small it takes two minutes.",
+      "Never skip twice in a row.",
+      "Put tomorrow's task where you will see it tonight.",
+      "Track the streak, not perfection.",
+      "Plan the hardest task for your most energetic hour.",
+      "Say your plan out loud before you begin.",
+      "Reward the effort, not only the result.",
+      "Keep your phone out of reach during the first task.",
+      "Review the week on Sunday and change one thing."
+    ]
+  },
+  "ru": {
+    "facts": [
+      "Мёд в закрытой ёмкости может оставаться съедобным тысячи лет.",
+      "У осьминога три сердца.",
+      "Сутки на Венере длиннее её года.",
+      "С точки зрения ботаники банан — ягода, а клубника — нет.",
+      "Вомбаты оставляют после себя кубические катышки.",
+      "Звук в воде распространяется примерно в четыре раза быстрее, чем в воздухе.",
+      "Стая фламинго по-английски называется flamboyance.",
+      "Свет от Солнца идёт до Земли около восьми минут.",
+      "Акулы появились раньше деревьев.",
+      "Летом в жару Эйфелева башня становится выше на несколько сантиметров."
+    ],
+    "tips": [
+      "Привяжите новую привычку к той, что уже делаете каждый день.",
+      "Сделайте первый шаг таким маленьким, чтобы он занимал две минуты.",
+      "Не пропускайте два дня подряд.",
+      "Положите завтрашнее дело туда, где увидите его вечером.",
+      "Следите за серией, а не за идеальностью.",
+      "Самую сложную задачу планируйте на пик энергии.",
+      "Проговорите план вслух перед началом.",
+      "Награждайте усилие, а не только результат.",
+      "Уберите телефон из зоны досягаемости на время первой задачи.",
+      "В воскресенье подведите итоги недели и поменяйте одну вещь."
+    ]
+  }
+}

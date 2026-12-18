@@ -1,0 +1,17 @@
+services:
+  backend:
+    build: ./backend
+    environment:
+      SECRET_KEY: ${SECRET_KEY:-change-me-to-a-long-random-string-of-32-plus-chars}
+      NEWS_OFFLINE: ${NEWS_OFFLINE:-0}
+      CORS_ORIGINS: http://localhost:8080
+    volumes:
+      - app-data:/app/data   # SQLite database lives here
+  frontend:
+    build: ./frontend
+    ports:
+      - "8080:80"
+    depends_on:
+      - backend
+volumes:
+  app-data:
